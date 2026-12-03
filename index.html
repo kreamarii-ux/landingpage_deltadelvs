@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delta Devs | Diseño y soluciones digitales</title>
+  <meta name="description" content="Delta Devs une diseño y desarrollo web con invitaciones digitales para negocios y eventos sociales. Conoce nuestros servicios.">
+  <meta name="theme-color" content="#0D1117">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body class="home-page" data-theme="dark">
+
+  <header>
+    <a class="brand-link" href="#inicio" aria-label="Delta Devs, ir al inicio">
+      <img class="brand-logo" src="assets/brand/Imagotipo-DeltaDevs-white.png" data-logo-dark="assets/brand/Imagotipo-DeltaDevs-white.png" data-logo-light="assets/brand/Imagotipo-DeltaDevs-original.png" alt="" width="3300" height="665">
+    </a>
+
+    <div class="header-tools">
+      <nav aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="invitaciones.html#contacto" data-channel="whatsapp">Contacto</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Activar modo claro">
+        <span class="theme-icon" data-theme-icon aria-hidden="true">☀</span>
+        <span data-theme-label>Modo claro</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <p class="hero-eyebrow">CREATIVIDAD + TECNOLOGÍA</p>
+      <h1>En Delta Devs unimos diseño y desarrollo para crear soluciones digitales pensadas para cada negocio.</h1>
+      <p class="hero-description">
+        Creamos experiencias visuales y digitales para impulsar marcas, proyectos y negocios.
+      </p>
+      <a class="button" href="#servicios">Conoce nuestros servicios</a>
+    </section>
+
+    <section id="servicios">
+      <h2 class="section-title">Servicios para tu negocio y tus eventos</h2>
+
+      <p class="section-description">
+        Creamos sitios web e invitaciones digitales para presentar tu negocio y compartir tus momentos especiales.
+      </p>
+
+<div class="services" id="servicesContainer">
+
+  <article class="service-card service-card--web">
+    <div class="service-card-layout">
+      <div class="service-details-copy">
+        <h3><button type="button" class="card-toggle" aria-controls="detalle-web" aria-expanded="false">Desarrollo y sitios web</button></h3>
+        <p class="service-summary">Creamos landing pages y sitios web adaptables que presentan tu negocio y facilitan el contacto con tus clientes.</p>
+        <span class="expand-label">+ Explorar servicios</span>
+      </div>
+      <figure class="service-example">
+        <img src="assets/services/identidad-grafica.gif" alt="Muestra animada de identidad gráfica y diseño visual" loading="lazy" decoding="async">
+      </figure>
+    </div>
+    <div class="service-details" id="detalle-web">
+      <div class="web-services-grid">
+        <article class="web-service-card">
+          <button class="web-service-toggle" type="button" aria-controls="detalle-landing" aria-expanded="false">
+            <span class="web-service-visual"><img src="assets/images/w1.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="web-service-content">
+              <span class="web-service-kicker">UNA PÁGINA ESTRATÉGICA</span>
+              <span class="web-service-title">Landing page</span>
+              <span class="web-service-expand-label">+ Ver descripción</span>
+            </span>
+          </button>
+          <div class="web-service-details" id="detalle-landing">
+            <p>Una página enfocada en presentar tu oferta y facilitar el contacto con tus clientes.</p>
+          </div>
+        </article>
+
+        <article class="web-service-card">
+          <button class="web-service-toggle" type="button" aria-controls="detalle-sitio" aria-expanded="false">
+            <span class="web-service-visual"><img src="assets/images/web-umbral.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="web-service-content">
+              <span class="web-service-kicker">HASTA CUATRO PÁGINAS</span>
+              <span class="web-service-title">Sitio web</span>
+              <span class="web-service-expand-label">+ Ver descripción</span>
+            </span>
+          </button>
+          <div class="web-service-details" id="detalle-sitio">
+            <p>Organiza tus servicios, información y contacto en un sitio adaptable a computadora y móvil.</p>
+          </div>
+        </article>
+
+        <article class="web-service-card">
+          <button class="web-service-toggle" type="button" aria-controls="detalle-hosting" aria-expanded="false">
+            <span class="web-service-visual"><img src="assets/images/c0b7667a971c5cf8495e1da6224eb7f1.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="web-service-content">
+              <span class="web-service-kicker">PUBLICACIÓN Y ALOJAMIENTO</span>
+              <span class="web-service-title">Hosting administrado</span>
+              <span class="web-service-expand-label">+ Ver descripción</span>
+            </span>
+          </button>
+          <div class="web-service-details" id="detalle-hosting">
+            <p>Alojamos tu sitio y gestionamos su configuración para mantenerlo publicado y accesible.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </article>
+
+  <article class="service-card service-card--invitations">
+    <div class="service-card-layout">
+      <div class="service-details-copy">
+        <h3><button type="button" class="card-toggle" aria-controls="detalle-invitaciones" aria-expanded="false">Invitaciones digitales</button></h3>
+        <p class="service-summary">Creamos invitaciones digitales para bodas, XV años, cumpleaños y cualquier evento social, listas para personalizar y compartir.</p>
+        <span class="expand-label">+ Explorar servicios</span>
+      </div>
+      <figure class="service-example">
+        <img src="assets/services/identidad-grafica.gif" alt="Vista animada de un diseño gráfico personalizado" loading="lazy" decoding="async">
+      </figure>
+    </div>
+    <div class="service-details" id="detalle-invitaciones">
+      <div class="web-services-grid invitation-options-grid">
+        <article class="web-service-card invitation-option-card">
+          <button class="web-service-toggle" type="button" aria-controls="detalle-invitacion-boda" aria-expanded="false">
+            <span class="web-service-visual invitation-option-visual invitation-option-visual--boda" aria-hidden="true">
+              <span class="invitation-art-kicker">Nos casamos</span>
+              <strong class="invitation-art-name">María &amp; Daniel</strong>
+              <small class="invitation-art-note">Una historia para celebrar</small>
+            </span>
+            <span class="web-service-content">
+              <span class="web-service-kicker">CELEBRA EL AMOR</span>
+              <span class="web-service-title">Bodas</span>
+              <span class="web-service-expand-label">+ Ver descripción</span>
+            </span>
+          </button>
+          <div class="web-service-details" id="detalle-invitacion-boda">
+            <p>Una invitación elegante para compartir los detalles de tu celebración y recibir a tus invitados.</p>
+            <a class="detalle-enlace" href="invitaciones.html#boda">Ver ejemplo de boda</a>
+          </div>
+        </article>
+
+        <article class="web-service-card invitation-option-card">
+          <button class="web-service-toggle" type="button" aria-controls="detalle-invitacion-xv" aria-expanded="false">
+            <span class="web-service-visual invitation-option-visual invitation-option-visual--xv" aria-hidden="true">
+              <span class="invitation-art-kicker">Mis XV años</span>
+              <strong class="invitation-art-name">Valentina</strong>
+              <small class="invitation-art-note">Una noche mágica</small>
+            </span>
+            <span class="web-service-content">
+              <span class="web-service-kicker">UN DÍA INOLVIDABLE</span>
+              <span class="web-service-title">XV años</span>
+              <span class="web-service-expand-label">+ Ver descripción</span>
+            </span>
+          </button>
+          <div class="web-service-details" id="detalle-invitacion-xv">
+            <p>Diseñamos una invitación especial para anunciar la fecha, el lugar y los momentos de tu fiesta.</p>
+            <a class="detalle-enlace" href="invitaciones.html#xv">Ver ejemplo de XV años</a>
+          </div>
+        </article>
+
+        <article class="web-service-card invitation-option-card">
+          <button class="web-service-toggle" type="button" aria-controls="detalle-invitacion-cumple" aria-expanded="false">
+            <span class="web-service-visual invitation-option-visual invitation-option-visual--cumple" aria-hidden="true">
+              <span class="invitation-art-kicker">¡Estás invitado!</span>
+              <strong class="invitation-art-name">Birthday Party</strong>
+              <small class="invitation-art-note">Let's celebrate</small>
+            </span>
+            <span class="web-service-content">
+              <span class="web-service-kicker">UN MOTIVO PARA CELEBRAR</span>
+              <span class="web-service-title">Cumpleaños</span>
+              <span class="web-service-expand-label">+ Ver descripción</span>
+            </span>
+          </button>
+          <div class="web-service-details" id="detalle-invitacion-cumple">
+            <p>Comparte una invitación original con la información y el estilo de tu festejo.</p>
+            <a class="detalle-enlace" href="invitaciones.html#cumpleanos">Ver ejemplo de cumpleaños</a>
+          </div>
+        </article>
+      </div>
+      <a class="button" href="invitaciones.html">Explorar invitaciones digitales</a>
+    </div>
+  </article>
+
+      </div>
+      <a class="button services-contact-cta" href="invitaciones.html#contacto" data-channel="whatsapp">¿Creamos algo juntos?</a>
+    </section>
+
+    <section class="portfolio" id="portafolio" aria-labelledby="titulo-portafolio" hidden>
+
+  <p class="portfolio-label">NUESTRO TRABAJO</p>
+
+  <h2 class="section-title" id="titulo-portafolio">Ideas que toman forma.</h2>
+
+  <p class="section-description">
+    Exploramos el diseño y la tecnología para crear
+    experiencias visuales y digitales.
+  </p>
+
+  <div class="portfolio-grid">
+
+    <article class="portfolio-card">
+      <div class="project-art art-brand">
+        <span class="art-number">01</span>
+        <span class="art-title">BRAND<br>IDENTITY</span>
+        <span class="art-symbol" aria-hidden="true">Δ</span>
+      </div>
+
+      <div class="project-info">
+        <span>BRANDING / IDENTIDAD</span>
+        <h3>Identidad de marca</h3>
+        <p>Concepto visual y construcción de marca.</p>
+      </div>
+    </article>
+
+    <article class="portfolio-card">
+      <div class="project-art art-web">
+        <span class="art-number">02</span>
+        <span class="art-title">DIGITAL<br>EXPERIENCE</span>
+        <span class="art-symbol" aria-hidden="true">⌘</span>
+      </div>
+
+      <div class="project-info">
+        <span>DISEÑO / WEB</span>
+        <h3>Experiencia digital</h3>
+        <p>Diseño de interfaces y experiencias web.</p>
+      </div>
+    </article>
+
+    <article class="portfolio-card">
+      <div class="project-art art-creative">
+        <span class="art-number">03</span>
+        <span class="art-title">CREATIVE<br>STUDIO</span>
+        <span class="art-symbol" aria-hidden="true">✳</span>
+      </div>
+
+      <div class="project-info">
+        <span>DISEÑO / CREATIVIDAD</span>
+        <h3>Universo creativo</h3>
+        <p>Soluciones gráficas y comunicación visual.</p>
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+    <section class="closing-cta" aria-labelledby="titulo-cierre">
+      <span class="closing-cta-label">HASTA LA PRÓXIMA</span>
+      <h2 class="section-title" id="titulo-cierre">Gracias por llegar hasta aquí.</h2>
+      <p>Si tienes un negocio, una marca o una celebración en mente, en Delta Devs nos encantará crear contigo una experiencia digital hecha para ti.</p>
+      <a class="button" href="invitaciones.html#contacto" data-channel="whatsapp">Hablemos de tu proyecto</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Delta Devs. Todos los derechos reservados.
+    <a class="footer-invitaciones" href="invitaciones.html">Invitaciones digitales</a>
+  </footer>
+</body>
+</html>

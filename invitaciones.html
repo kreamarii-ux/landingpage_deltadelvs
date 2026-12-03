@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitaciones digitales | Delta Devs</title>
+
+  <style>
+    :root {
+      --fondo: #090914;
+      --superficie: #121225;
+      --texto: #f5f3ff;
+      --morado: #9857ff;
+      --rosa: #e6a8c7;
+      --dorado: #d9b978;
+      --verde: #79c9c0;
+      --lavanda: #a8a4ff;
+      --secundario: #aaa8bd;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--fondo);
+      color: var(--texto);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* NAVEGACIÓN */
+
+    header {
+      padding: 22px 8%;
+      background: #090914;
+      border-bottom: 1px solid #ffffff12;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    nav > a {
+      font-weight: bold;
+      letter-spacing: 3px;
+      color: var(--morado);
+    }
+
+    .brand-logo {
+      display: block;
+      width: clamp(140px, 17vw, 190px);
+      height: auto;
+    }
+
+    nav div {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    nav div a {
+      font-size: 14px;
+      color: var(--secundario);
+      transition: 0.3s;
+    }
+
+    nav div a:hover {
+      color: var(--lavanda);
+    }
+
+    /* PORTADA */
+
+    #inicio {
+      min-height: 570px;
+      padding: 100px 12%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      background:
+        radial-gradient(circle at 85% 30%, #9857ff35 0, transparent 30%),
+        radial-gradient(circle at 15% 80%, #e6a8c720 0, transparent 30%),
+        radial-gradient(circle at 65% 100%, #79c9c015 0, transparent 35%),
+        var(--fondo);
+    }
+
+    #inicio > p:first-child {
+      color: var(--lavanda);
+      letter-spacing: 4px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 22px;
+    }
+
+    #inicio h1 {
+      max-width: 750px;
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 6vw, 76px);
+      font-weight: normal;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+
+    #inicio p:nth-of-type(2) {
+      max-width: 520px;
+      color: var(--secundario);
+      margin-bottom: 30px;
+    }
+
+    #inicio a {
+      background: var(--morado);
+      color: white;
+      padding: 14px 26px;
+      border-radius: 30px;
+      transition: 0.3s;
+      box-shadow: 0 0 25px #9857ff35;
+    }
+
+    #inicio a:hover {
+      background: var(--lavanda);
+      color: #090914;
+      transform: translateY(-3px);
+    }
+
+    /* DISEÑOS */
+
+    #disenos {
+      padding: 90px 8%;
+      text-align: center;
+    }
+
+    #disenos h2,
+    #servicios h2,
+    #contacto h2 {
+      font-family: Georgia, serif;
+      font-size: clamp(30px, 4vw, 46px);
+      font-weight: normal;
+      margin-bottom: 12px;
+    }
+
+    #disenos > p,
+    #servicios p,
+    #contacto p {
+      color: var(--secundario);
+    }
+
+    #disenos article {
+      display: inline-flex;
+      flex-direction: column;
+      text-align: left;
+      vertical-align: top;
+      width: 22%;
+      margin: 35px 1% 0;
+      padding: 18px;
+      border-radius: 18px;
+      background: var(--superficie);
+      border: 1px solid #ffffff18;
+      box-shadow: 0 10px 30px #00000030;
+      transition: 0.3s;
+    }
+
+    #disenos article:hover {
+      transform: translateY(-8px);
+      border-color: var(--morado);
+      box-shadow: 0 16px 35px #9857ff30;
+    }
+
+    #disenos article h3 {
+      font-family: Georgia, serif;
+      font-size: 24px;
+      margin-bottom: 8px;
+      color: var(--lavanda);
+    }
+
+    #disenos article p {
+      font-size: 14px;
+      color: var(--secundario);
+    }
+
+    /* IMÁGENES DE LAS TARJETAS */
+
+    .design-card {
+      overflow: hidden;
+    }
+
+    .card-image {
+      min-height: 260px;
+      margin-bottom: 22px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 12px;
+      padding: 25px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .boda-image {
+      background:
+        radial-gradient(circle at 20% 20%, #f3c6d7 0%, transparent 35%),
+        linear-gradient(145deg, #38243d, #171323 70%);
+      border: 1px solid #a77a9d;
+    }
+
+    .boda-image span {
+      color: #f3c6d7;
+      font-family: Georgia, serif;
+      font-size: 15px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .boda-image strong {
+      color: #fff5f8;
+      font-family: Georgia, serif;
+      font-size: 32px;
+      font-weight: normal;
+    }
+
+    .boda-image small {
+      color: #e6c8d8;
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    .xv-image {
+      background:
+        radial-gradient(circle at 80% 20%, #e4a5ff, transparent 35%),
+        linear-gradient(145deg, #34204e, #171323);
+      border: 1px solid #a98acb;
+    }
+
+    .cumple-image {
+      background:
+        radial-gradient(circle at 20% 20%, #ffcf8b, transparent 35%),
+        linear-gradient(145deg, #603c38, #211927);
+      border: 1px solid #d9b978;
+    }
+
+    .evento-image {
+      background:
+        radial-gradient(circle at 80% 20%, #8de0d4, transparent 35%),
+        linear-gradient(145deg, #19413f, #151c2b);
+      border: 1px solid #79c9c0;
+    }
+
+    .xv-image span,
+    .cumple-image span,
+    .evento-image span {
+      color: #fff0fa;
+      font-family: Georgia, serif;
+      letter-spacing: 2px;
+      font-size: 14px;
+    }
+
+    .xv-image strong,
+    .cumple-image strong,
+    .evento-image strong {
+      color: white;
+      font-family: Georgia, serif;
+      font-size: 30px;
+      font-weight: normal;
+    }
+
+    .xv-image small,
+    .cumple-image small,
+    .evento-image small {
+      color: #f5eafa;
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    /* SERVICIOS */
+
+    #servicios {
+      padding: 90px 12%;
+      text-align: center;
+      background:
+        radial-gradient(circle at 80% 50%, #79c9c020, transparent 40%),
+        var(--superficie);
+    }
+
+    /* CONTACTO */
+
+    #contacto {
+      padding: 90px 12%;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 100%, #9857ff25, transparent 50%),
+        var(--fondo);
+    }
+
+    #contacto p {
+      margin: 15px 0 25px;
+    }
+
+    #contacto a {
+      display: inline-block;
+      padding: 13px 25px;
+      border: 1px solid var(--morado);
+      border-radius: 30px;
+      color: var(--lavanda);
+      transition: 0.3s;
+    }
+
+    #contacto a:hover {
+      background: var(--morado);
+      color: white;
+    }
+
+    /* BOTÓN WHATSAPP */
+
+    #contacto .whatsapp-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 25px;
+      background: #9857ff;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s ease;
+      box-shadow: 0 0 18px #9857ff55;
+    }
+
+    #contacto .whatsapp-button:hover {
+      background: #b17dff;
+      transform: translateY(-3px);
+      box-shadow: 0 0 25px #9857ff99;
+    }
+
+    /* PIE DE PÁGINA */
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      background: #05050d;
+      color: var(--secundario);
+      font-size: 13px;
+    }
+
+    /* ADAPTACIÓN A CELULARES */
+
+    @media (max-width: 800px) {
+      nav {
+        flex-direction: column;
+      }
+
+      nav div {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      #disenos article {
+        width: 45%;
+      }
+    }
+
+    @media (max-width: 500px) {
+      #inicio {
+        padding: 80px 8%;
+      }
+
+      #disenos article {
+        width: 100%;
+        margin: 15px 0;
+      }
+    }
+  </style>
+  <meta name="description" content="Invitaciones digitales personalizadas para bodas, XV años, cumpleaños y eventos especiales. Descubre los diseños y consulta tu celebración.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" aria-label="Delta Devs, ir al inicio">
+        <img class="brand-logo" src="assets/brand/Imagotipo-DeltaDevs-white.png" alt="" width="3300" height="665">
+      </a>
+
+      <div>
+        <a href="#inicio">Inicio</a>
+        <a href="#disenos">Diseños</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="inicio">
+      <p>DELTA DEVS PRESENTA</p>
+
+      <h1>Momentos únicos, invitaciones inolvidables.</h1>
+
+      <p>
+        Diseñamos invitaciones digitales personalizadas
+        para celebrar los momentos más especiales de tu vida.
+      </p>
+
+      <a href="#disenos">Descubre nuestros diseños</a>
+    </section>
+
+    <section id="disenos">
+      <h2>Una invitación para cada ocasión</h2>
+      <p>Encuentra el estilo ideal para tu celebración.</p>
+
+      <article class="design-card" id="boda">
+        <div class="card-image boda-image">
+          <span>Nos casamos</span>
+          <strong>María &amp; Daniel</strong>
+          <small>Una historia para celebrar</small>
+        </div>
+        <h3><a class="consulta-invitacion" href="#contacto" aria-label="Consultar una invitación de boda" title="Consultar una invitación de boda">Bodas</a></h3>
+        <p>Invitaciones elegantes y personalizadas para celebrar el amor.</p>
+      </article>
+
+      <article class="design-card" id="xv">
+        <div class="card-image xv-image">
+          <span>Mis XV años</span>
+          <strong>Valentina</strong>
+          <small>Una noche mágica</small>
+        </div>
+        <h3><a class="consulta-invitacion" href="#contacto" aria-label="Consultar una invitación de XV años" title="Consultar una invitación de XV años">XV años</a></h3>
+        <p>Diseños especiales para celebrar una etapa inolvidable.</p>
+      </article>
+
+      <article class="design-card" id="cumpleanos">
+        <div class="card-image cumple-image">
+          <span>¡Estás invitado!</span>
+          <strong>Birthday Party</strong>
+          <small>Let's celebrate</small>
+        </div>
+        <h3><a class="consulta-invitacion" href="#contacto" aria-label="Consultar una invitación de cumpleaños" title="Consultar una invitación de cumpleaños">Cumpleaños</a></h3>
+        <p>Invitaciones originales para celebrar a tu manera.</p>
+      </article>
+
+      <article class="design-card" id="evento">
+        <div class="card-image evento-image">
+          <span>Una ocasión especial</span>
+          <strong>Save the date</strong>
+          <small>Te esperamos</small>
+        </div>
+        <h3><a class="consulta-invitacion" href="#contacto" aria-label="Consultar una invitación de evento especial" title="Consultar una invitación de evento especial">Eventos especiales</a></h3>
+        <p>Diseños personalizados para cualquier celebración.</p>
+      </article>
+
+    </section>
+
+    <section id="servicios">
+      <h2>Más que una invitación</h2>
+      <p>
+        Creamos experiencias digitales para compartir,
+        informar y celebrar.
+      </p>
+    </section>
+
+    <section id="contacto">
+      <h2>¡Hagamos algo especial!</h2>
+      <p>Cuéntanos qué quieres celebrar y diseñemos tu invitación.</p>
+
+      <a href="index.html">Conoce Delta Devs</a>
+
+      <a
+        href="https://wa.me/525574702381?text=Hola%2C%20me%20interesan%20sus%20invitaciones%20digitales."
+        class="whatsapp-button" data-channel="whatsapp"
+        target="_blank"
+        rel="noopener noreferrer">
+        Contactar por WhatsApp
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Delta Devs. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
